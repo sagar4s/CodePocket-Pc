@@ -1,0 +1,6 @@
+{
+  "name": "OfflineCoder",
+  "description": "Windows desktop ChatGPT-style offline AI coding assistant built with Python, CustomTkinter, SQLite, and onnxruntime-genai with an in-app Hugging Face ONNX downloader.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
